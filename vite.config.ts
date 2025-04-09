@@ -39,5 +39,15 @@ export default defineConfig({
 	},
 	worker: {
 		format: 'es'
+	},
+	
+    server: {
+        fs: {
+            // Add the static directory to the allow list
+            allow: [
+                './src', // Default source directory
+                './node_modules' // Node modules directory
+            ]
+        },
 	}
 });

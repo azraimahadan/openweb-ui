@@ -1,0 +1,14 @@
+model_list:
+  - model_name: GPT-4o-mini
+    litellm_params:
+      model: azure/gpt-4o-mini
+      api_base: https://unis-openai-service.openai.azure.com/openai/deployments/gpt-4o-mini/chat/completions?api-version=2024-08-01-preview # runs os.getenv("AZURE_API_BASE")
+      api_key: 2iTvY97oAZOkH0n5C8xkIP0MNE3pijZpdR328qBEwxsW3CcukVUvJQQJ99BAACL93NaXJ3w3AAABACOGzCYv # runs os.getenv("AZURE_API_KEY")
+      api_version: 2025-01-01-preview # runs os.getenv("AZURE_API_VERSION")
+
+  - model_name: DeepSeek-R1
+    litellm_params:
+      model: azure/deepseek-r1
+      api_base: https://DeepSeek-R1-kseus.eastus.models.ai.azure.com/v1/chat/completions?api-version=2024-08-01-preview # runs os.getenv("AZURE_API_BASE")
+      api_key: eiLJFYd8LfB4mEDcccmaqqYLKxypGd48 # runs os.getenv("AZURE_API_KEY")
+      api_version: 2025-01-01-preview # runs os.getenv("AZURE_API_VERSION")
