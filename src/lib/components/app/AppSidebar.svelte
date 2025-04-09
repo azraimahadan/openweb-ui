@@ -49,7 +49,7 @@
 			}}
 		>
 			<img
-				src="/static/favicon.png"
+				src="/static/tm.svg.png"
 				class="size-10 {selected === '' ? 'rounded-2xl' : 'rounded-full'}"
 				alt="logo"
 				draggable="false"
